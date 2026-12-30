@@ -6,7 +6,7 @@ I'm Jaclyn Chiam, a Computer Science student at Sunway University.
 - Software Development
 - Backend Development
 
-💭 Currently learning Object Oriented Programming(OOP) and Data Structures & Algorithms (DSA). 
+💭 Currently learning Object Oriented Programming(OOP) and self-learning Data Structures & Algorithms (DSA). 
 
 🚀 I enjoy building real-world applications and exploring how backend systems work.
 
